@@ -394,6 +394,7 @@
                     <xsd:attribute name="visibleInOai" type="xsd:boolean" default="true"/>
                     <xsd:attribute name="visibleInFrontdoor" type="xsd:boolean" default="true"/>
                     <xsd:attribute name="sortOrder" type="xsd:int"/>
+                    <xsd:attribute name="role" type="xsd:string"/>
                 </xsd:complexType>
             </xsd:element>
         </xsd:sequence>
